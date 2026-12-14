@@ -11,6 +11,7 @@ Worksheets for medical practices live in a sister repo, [practice-ai-payback-wor
 | File | What it answers | Article |
 | --- | --- | --- |
 | [unattended-agent-checklist.md](unattended-agent-checklist.md) | Is this AI agent or routine ready to run with nobody watching each step? | [What Actually Breaks When AI Agents Run Unattended?](https://seriousai.partners/what-breaks-when-ai-agents-run-unattended/) |
+| [workflow-handoff-worksheet.md](workflow-handoff-worksheet.md) | How much of one workflow can AI take over, and which steps stay with a person? | [How Much of a Workflow Can AI Actually Take Over?](https://seriousai.partners/how-much-of-a-workflow-can-ai-take-over/) |
 
 ## Limits
 
