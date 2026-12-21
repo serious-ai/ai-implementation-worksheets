@@ -4,12 +4,12 @@ Why does adding more instructions make AI less reliable, and where should each r
 
 ## The worksheet
 
-Give every rule its own row. The first two rows are ours, filled in.
+Give every rule its own row. The first two rows are examples from our own setup, and their last column is the test to run.
 
-| The rule, in your words | Has it been broken? | Yes-or-no answer? | When does it apply? | Does another rule disagree? | Where it goes | Proof it works |
+| The rule, in your words | Has it been broken? | Yes-or-no answer? | When does it apply? | Does another rule disagree? | Where it goes | How to prove it works |
 | --- | --- | --- | --- | --- | --- | --- |
-| Never use em dashes | Held most of the time | Yes | Every draft | No | A style checker | The last draft that broke it gets stopped |
-| Don't archive an email when a person is waiting on a reply | Yes, again within five days | Yes | Every inbox run | No | Code that blocks the archive | The last wrong archive gets blocked |
+| Never use em dashes | Held most of the time | Yes | Every draft | Look for a style guide that allows them | A style checker | Run it on the last draft that broke the rule |
+| Don't archive an email when a person is waiting on a reply | Yes, again within five days | Yes | Every inbox run | Look for a rule that says to clear the inbox | Code that blocks the archive | Run it on the last email that was archived by mistake |
 | Your first rule | | Yes / no | Every run / one job | | Check / job file / prompt / delete | |
 | Your next rule | | | | | | |
 
